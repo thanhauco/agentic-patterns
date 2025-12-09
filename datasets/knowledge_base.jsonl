@@ -1,0 +1,4 @@
+{"id":"kb1","text":"RAG improves groundedness by retrieving relevant context before generation.","source":"agentic-guide"}
+{"id":"kb2","text":"ReAct alternates reasoning, actions, and observations for tool-using agents.","source":"agentic-guide"}
+{"id":"kb3","text":"Checkpointing persists agent state so long-running work can resume safely.","source":"ops-guide"}
+{"id":"kb4","text":"Human-in-loop review is essential for high-impact or low-confidence actions.","source":"governance-guide"}

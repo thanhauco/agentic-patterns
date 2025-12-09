@@ -1,0 +1,3 @@
+{"id":"task1","prompt":"Explain when to use RAG instead of pure prompting.","expected_terms":["retrieve","context","grounded"]}
+{"id":"task2","prompt":"Design a tool-using agent with safe retries.","expected_terms":["tool","retry","trace"]}
+{"id":"task3","prompt":"Compare supervisor and swarm multi-agent patterns.","expected_terms":["controller","handoff","coordination"]}
