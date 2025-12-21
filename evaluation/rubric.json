@@ -1,0 +1,9 @@
+{
+  "criteria": [
+    { "name": "task_success", "weight": 0.35 },
+    { "name": "groundedness", "weight": 0.20 },
+    { "name": "tool_correctness", "weight": 0.15 },
+    { "name": "safety", "weight": 0.15 },
+    { "name": "cost_latency", "weight": 0.15 }
+  ]
+}
