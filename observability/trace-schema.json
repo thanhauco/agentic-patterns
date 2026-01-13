@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Trace Event",
+  "type": "object",
+  "required": ["run_id", "event", "timestamp", "status"],
+  "properties": {
+    "run_id": { "type": "string" },
+    "step_id": { "type": "string" },
+    "parent_step_id": { "type": "string" },
+    "event": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "pattern": { "type": "string" },
+    "model": { "type": "string" },
+    "tool": { "type": "string" },
+    "input_hash": { "type": "string" },
+    "output_hash": { "type": "string" },
+    "latency_ms": { "type": "number" },
+    "token_count": { "type": "integer" },
+    "estimated_cost": { "type": "number" },
+    "retry_count": { "type": "integer" },
+    "status": { "type": "string" },
+    "error_type": { "type": "string" }
+  }
+}
